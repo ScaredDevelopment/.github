@@ -38,7 +38,7 @@ We develop tools designed to make Minecraft servers safer, more stable and easie
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ScaredDevelopment/.github/main/profile/assets/crashfixgif.gif" width="420" alt="CrashFix Logo">
+<img src="https://raw.githubusercontent.com/ScaredDevelopment/.github/main/profile/assets/crashfixgif.gif" width="720" alt="CrashFix Logo">
 
 **Modern Minecraft Anti-Crash Protection**
 
